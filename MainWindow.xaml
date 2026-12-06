@@ -1,0 +1,25 @@
+﻿<Window x:Class="PinCal.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="PinCal" Height="720" Width="1080"
+        WindowStyle="None" AllowsTransparency="False"
+        ResizeMode="CanResizeWithGrip" ShowInTaskbar="False" Background="#1F1F1F">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="28"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid x:Name="TitleBar" Grid.Row="0" Background="#202124" MouseLeftButtonDown="TitleBar_MouseLeftButtonDown">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0,0,0">
+                <TextBlock Text="PinCal" Foreground="#E8EAED" FontSize="12" FontWeight="SemiBold" VerticalAlignment="Center"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                <Button x:Name="BtnLock" Content="🔓 未锁定" Click="BtnLock_Click" Background="Transparent" Foreground="#BDC1C6" BorderThickness="0" Padding="8,2" Cursor="Hand" FontSize="11"/>
+                <Button Content="↻ 刷新" Click="BtnRefresh_Click" Background="Transparent" Foreground="#BDC1C6" BorderThickness="0" Padding="8,2" Cursor="Hand" FontSize="11"/>
+                <Button Content="✕" Click="BtnClose_Click" Background="Transparent" Foreground="#F28B82" BorderThickness="0" Padding="10,2" Cursor="Hand" FontSize="12"/>
+            </StackPanel>
+        </Grid>
+        <wv2:WebView2 x:Name="CalendarWebView" Grid.Row="1"/>
+    </Grid>
+</Window>
