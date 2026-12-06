@@ -1,13 +1,6 @@
 # PinCal
 
-<p align="center">
-  <a href="#简体中文">简体中文</a> •
-  <a href="#english">English</a> •
-  <a href="#deutsch">Deutsch</a> •
-  <a href="#français">Français</a>
-</p>
-
----
+[简体中文](#简体中文) • [English](#english) • [Deutsch](#deutsch) • [Français](#français)
 
 ## 简体中文
 
